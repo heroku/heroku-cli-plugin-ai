@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.7](https://github.com/heroku/heroku-cli-plugin-ai/compare/plugin-ai-v2.0.6...plugin-ai-v2.0.7) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#194](https://github.com/heroku/heroku-cli-plugin-ai/issues/194)) ([9e33731](https://github.com/heroku/heroku-cli-plugin-ai/commit/9e3373158652a8e277b2b8b886429df02c8db584))
+* bump ws from 8.21.1 to 8.23.1 ([#195](https://github.com/heroku/heroku-cli-plugin-ai/issues/195)) ([d83cdc4](https://github.com/heroku/heroku-cli-plugin-ai/commit/d83cdc435808da3e02e43d360da5db46cf9f980d))
+* override minimatch and glob to patched majors (security) ([#197](https://github.com/heroku/heroku-cli-plugin-ai/issues/197)) ([51aa37d](https://github.com/heroku/heroku-cli-plugin-ai/commit/51aa37ddeefcd338e3d0e0a6a9e7ce075da79f67))
+
 ## [2.0.6](https://github.com/heroku/heroku-cli-plugin-ai/compare/plugin-ai-v2.0.5...plugin-ai-v2.0.6) (2026-11-09)
 
 
